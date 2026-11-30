@@ -1,11 +1,4 @@
 date,name,value,category
-2021-11-30,Microsoft,2455.0241521,Hyperscaler
-2021-11-30,Amazon,1896.077085,Hyperscaler
-2021-11-30,Alphabet,1728.3555931684764,Hyperscaler
-2021-11-30,Meta,829.3980369484419,AI Platform
-2021-11-30,NVIDIA,787.588,AI Infra
-2021-11-30,TSMC,607.596132,AI Infra
-2021-11-30,AMD,259.7410533,AI Infra
 2021-12-31,Microsoft,2497.5762208,Hyperscaler
 2021-12-31,Amazon,1802.760032,Hyperscaler
 2021-12-31,Alphabet,1764.2868757607737,Hyperscaler
